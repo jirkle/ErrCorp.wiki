@@ -19,7 +19,7 @@ The script is divided into several files. Input is solved in `main.py` and `Wiki
 in `PageProcessor.py`, error extraction in `ErrorExtractor.py`, post processing in `PostProcessor.py` and `ErrorClassifier.py` and finally, output addresses `Export.py`.
 
 ### How it works
-ErrCorp takes Wikipedia dump/page name and processes it page by page. During processing, it compares the content of every two adjacent revisions and gets unique sentences in older and newer revision. Then ErrCorp links each old sentence to best matching new sentence. One sentence could have been edited multiple times over multiple revisions so evolution resolution is started after extracting all sentence pairs. Then the script does the comparison for each older version against the newest version of sentence and extracts errors based on characters. These minimal changes are post-processed afterward, expanded to whole words, classified and marked as errors.
+ErrCorp takes Wikipedia dump/page name and processes it page by page. During processing, it compares the content of every two adjacent revisions and gets unique sentences in older and newer revision. Then ErrCorp links each old sentence to best matching new sentence. One sentence could have been edited multiple times over multiple revisions so evolution resolution is started after extracting all sentence pairs. Then the script does the comparison for each older version of sentence against the newest version and extracts errors based on characters. These minimal changes are post-processed afterward, expanded to whole words, classified and annotated in the newest version of the sentence as errors.
 
 #### Input
 ![](https://github.com/jirkle/ErrCorp/blob/master/res/1-Input.jpeg)
